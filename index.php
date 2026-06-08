@@ -224,9 +224,9 @@
                                 Modul 3
                             </h4>
                             <p class="text-muted">
-                                Aplikasi Percetakan
+                                Dasar PHP
                             </p>
-                            <a href="praktikum/Praktikum Web Mod3/"
+                            <a href="praktikum/praktikum-web-mod3-main/"
                                 class="btn btn-primary w-100">
                                 Buka Project
                             </a>
@@ -243,7 +243,7 @@
                             <p class="text-muted">
                                 Perulangan PHP
                             </p>
-                            <a href="praktikum/modul 5/"
+                            <a href="praktikum/praktikum_web_modul5-main/"
                                 class="btn btn-primary w-100">
                                 Buka Project
                             </a>
@@ -260,7 +260,7 @@
                             <p class="text-muted">
                                 Array PHP
                             </p>
-                            <a href="praktikum/modul_6/"
+                            <a href="praktikum/Praktikum-Web-modul6-main/"
                                 class="btn btn-primary w-100">
                                 Buka Project
                             </a>
@@ -275,9 +275,9 @@
                                 Modul 7
                             </h4>
                             <p class="text-muted">
-                                Form Login PHP
+                                Form
                             </p>
-                            <a href="praktikum/modul_7/"
+                            <a href="praktikum/Praktikum-Web-Modul7-main/"
                                 class="btn btn-primary w-100">
                                 Buka Project
                             </a>
